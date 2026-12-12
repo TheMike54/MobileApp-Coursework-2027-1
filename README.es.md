@@ -65,6 +65,26 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 </details>
 
+<details>
+<summary><b>Equipo El Paso Final</b> · TheMike54 · VictorMoreno-Code · IanRey692 · El Paso Final · Five Nights at ESCOM · POW</summary>
+<br>
+
+Portafolio de equipo de **El Paso Final**, metroidvania 2D original para Android (Godot 4.7.2) en beta abierta en [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal), y de las aportaciones del equipo a **Five Nights at ESCOM** (GameMaker) y **Politécnico Open World** (Android/KMP). Cada ficha describe el proyecto y qué hizo cada integrante.
+
+| Proyecto | Qué entrega el equipo | Ficha |
+|---|---|---|
+| El Paso Final | Juego original hecho desde cero: zonas La Celda y Las Raíces, combate con katana, mapa, tienda, viaje rápido, amuletos, controles táctiles y con control, validador y CI · [código](https://github.com/TheMike54/el-paso-final) · [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal) | [Ver](proyectos/VictorMoreno-Code/el-paso-final/README.md) |
+| Five Nights at ESCOM | Auditoría de código [PR #5](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5) · panel de Opciones [PR #6](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6) · Noche 3: la Operadora [PR #12](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12) · oficina de noche [PR #11](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/11) | [Ver](proyectos/VictorMoreno-Code/five-nights-at-escom/README.md) |
+| Politécnico Open World | Sirena en el especial de los policías [PR #145](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/145) · voz de reacción cuando conecta un especial [PR #154](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/154) · escenario Planetario IPN [PR #146](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/146) | [Ver](proyectos/VictorMoreno-Code/politecnico-open-world/README.md) |
+
+<img src="proyectos/VictorMoreno-Code/el-paso-final/docs/img/01_menu_principal.jpg" height="100" loading="lazy" alt="El Paso Final: menú principal">
+<img src="proyectos/VictorMoreno-Code/el-paso-final/docs/img/02_la_celda.jpg" height="100" loading="lazy" alt="El Paso Final: La Celda">
+<img src="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/01_operadora_cam13.jpg" height="100" loading="lazy" alt="Five Nights at ESCOM: la Operadora en la cámara 13">
+<img src="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/05_oficina_noche_laser.jpg" height="100" loading="lazy" alt="Five Nights at ESCOM: oficina de noche con el láser encendido">
+<img src="proyectos/VictorMoreno-Code/politecnico-open-world/docs/img/01_sirena_policia.jpg" height="100" loading="lazy" alt="POW: especial de la policía con el subtítulo de la sirena">
+
+</details>
+
 ## Repositorios de cursos y portafolios
 
 | Curso o recurso | Repositorios públicos |

@@ -22,9 +22,9 @@ Lo que se puede jugar en la versión entregada:
 - **Controles:** botones táctiles que el jugador puede acomodar con un editor, y soporte para control físico (probado con un control Xbox).
 - **Calidad:** validador del proyecto, guiones de prueba automatizados y CI en GitHub Actions; ajustes para que corra en teléfonos de gama baja.
 
-![Las Raíces en un teléfono Android](docs/img/02_las_raices_gameplay.jpg)
+![La Celda, la zona inicial](docs/img/02_la_celda.jpg)
 
-Las Raíces con los controles táctiles en pantalla (Curar, Atacar, Saltar, Pausa y Mapa).
+Primera sala de La Celda (PR #11): la lámpara, el pizarrón, la puerta de salida y las raíces que salen del piso. Captura en Windows a 1280×720.
 
 ### Descárgalo en Google Play
 
@@ -81,7 +81,7 @@ Base del proyecto, núcleo del juego, La Celda, menús y publicación.
 | El Eterno de `raices_3` también entrega el mapa de La Celda | [#66](https://github.com/TheMike54/el-paso-final/pull/66) |
 | Respuestas largas de la caja de preguntas y sliders del editor táctil | [#76](https://github.com/TheMike54/el-paso-final/pull/76) |
 
-También documentó el estado y las decisiones del proyecto ([#43](https://github.com/TheMike54/el-paso-final/pull/43), [#59](https://github.com/TheMike54/el-paso-final/pull/59), [#65](https://github.com/TheMike54/el-paso-final/pull/65)) y publica el juego en Google Play.
+También documentó el estado y las decisiones del proyecto ([#43](https://github.com/TheMike54/el-paso-final/pull/43), [#59](https://github.com/TheMike54/el-paso-final/pull/59), [#65](https://github.com/TheMike54/el-paso-final/pull/65)), publica el juego en Google Play y revisó los PR del equipo ([#31](https://github.com/TheMike54/el-paso-final/pull/31), [#32](https://github.com/TheMike54/el-paso-final/pull/32), [#33](https://github.com/TheMike54/el-paso-final/pull/33), [#34](https://github.com/TheMike54/el-paso-final/pull/34), [#35](https://github.com/TheMike54/el-paso-final/pull/35), [#36](https://github.com/TheMike54/el-paso-final/pull/36), [#38](https://github.com/TheMike54/el-paso-final/pull/38), [#41](https://github.com/TheMike54/el-paso-final/pull/41), [#42](https://github.com/TheMike54/el-paso-final/pull/42)).
 
 #### @VictorMoreno-Code
 
@@ -128,14 +128,14 @@ El código es MIT; el arte, la música y los textos son del equipo con todos los
 - **Run:** install Godot 4.7.2 stable, clone the repo, run the import, `verificar-entorno.ps1` and `validar.ps1` (commands above).
 - **Testing:** validator, scripted tests and CI in the source repo; manual tests on a Galaxy Tab S9 FE with an Xbox controller ([#3](https://github.com/TheMike54/el-paso-final/issues/3)) and on a phone with a controller ([#4](https://github.com/TheMike54/el-paso-final/issues/4)). Not tested on iOS.
 - **Who did what:**
-  - **@TheMike54:** project setup, validator and CI, game core, enemies/shop/fast travel, La Celda, menus, fixes and Google Play publishing (#1, #5, #6, #11, #30, #37, #39, #64, #66, #76).
+  - **@TheMike54:** project setup, validator and CI, game core, enemies/shop/fast travel, La Celda, menus, fixes and Google Play publishing (#1, #5, #6, #11, #30, #37, #39, #64, #66, #76), project documentation (#43, #59, #65) and review of nine teammates' PRs (#31 to #36, #38, #41, #42).
   - **@VictorMoreno-Code:** charm icons, backpack questions, Spitting Mushroom, dash room and closing screen, second half of Las Raíces, background layers and closing music (#32, #33, #35, #36, #38, #68, #69); tablet QA.
   - **@IanRey692:** Las Raíces base and first half (with the Moth), Cockroach enemy, hidden ledge, Las Raíces music and enemy art (#31, #34, #41, #42, #74, #75); phone QA.
 - **Credits and licenses:** code is MIT; art, music and story text belong to the team (all rights reserved); Cabin Sketch font under SIL OFL 1.1. AI use is disclosed in the [README for IAS](docs/README-for-IAS.md).
 
 ## Evidencias / Evidence
 
-Las dos capturas de arriba son del juego en Android (menú principal y Las Raíces). Abajo, recursos de las aportaciones de @VictorMoreno-Code tomados del repositorio en el commit entregado:
+Las capturas de arriba muestran el menú principal, la primera sala de La Celda y la ficha de Google Play. Abajo, recursos de las aportaciones de @VictorMoreno-Code tomados del repositorio en el commit entregado:
 
 ![Siete íconos de amuletos](docs/img/04_amuletos_7_iconos.png)
 
