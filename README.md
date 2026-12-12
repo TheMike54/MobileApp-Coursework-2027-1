@@ -280,7 +280,7 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 <summary><b>El Paso Final team</b> · TheMike54 · VictorMoreno-Code · IanRey692 · El Paso Final · Five Nights at ESCOM · POW</summary>
 <br>
 
-Team portfolio for **El Paso Final**, our original 2D metroidvania for Android (Godot 4.7.2), now in open beta on [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal), plus the team's contributions to the course's **Five Nights at ESCOM** (GameMaker) and **Politécnico Open World** (Android/KMP). Each page describes the project and what each member did.
+Team portfolio for **El Paso Final**, our original 2D metroidvania for Android (Godot 4.7.2), available in Mexico on [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal), plus the team's contributions to the course's **Five Nights at ESCOM** (GameMaker) and **Politécnico Open World** (Android/KMP). Each page describes the project and what each member did.
 
 | Project | What the team submitted | Page |
 |---|---|---|

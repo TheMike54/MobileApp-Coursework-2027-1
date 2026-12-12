@@ -397,7 +397,7 @@ Una instrucción o comando de voz se convierte en acciones reales en el teléfon
 <summary><b>Equipo El Paso Final</b> · TheMike54 · VictorMoreno-Code · IanRey692 · El Paso Final · Five Nights at ESCOM · POW</summary>
 <br>
 
-Portafolio de equipo de **El Paso Final**, metroidvania 2D original para Android (Godot 4.7.2) en beta abierta en [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal), y de las aportaciones del equipo a **Five Nights at ESCOM** (GameMaker) y **Politécnico Open World** (Android/KMP). Cada ficha describe el proyecto y qué hizo cada integrante.
+Portafolio de equipo de **El Paso Final**, metroidvania 2D original para Android (Godot 4.7.2) publicado en México en [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal), y de las aportaciones del equipo a **Five Nights at ESCOM** (GameMaker) y **Politécnico Open World** (Android/KMP). Cada ficha describe el proyecto y qué hizo cada integrante.
 
 | Proyecto | Qué entrega el equipo | Ficha |
 |---|---|---|

@@ -4,7 +4,7 @@
 
 **Equipo:** [@TheMike54](https://github.com/TheMike54) · [@VictorMoreno-Code](https://github.com/VictorMoreno-Code) · [@IanRey692](https://github.com/IanRey692)
 **Tecnología:** Godot 4.7.2 (GDScript) · Android `arm64`
-**Google Play:** [El Paso Final (Beta)](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal)
+**Google Play:** [El Paso Final](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal)
 **Origen:** [TheMike54/el-paso-final](https://github.com/TheMike54/el-paso-final), rama `main`, commit [`f0b5de3`](https://github.com/TheMike54/el-paso-final/commit/f0b5de3) (30 nov 2026)
 **Documentación de IA:** [README for IAS](docs/README-for-IAS.md)
 
@@ -28,9 +28,9 @@ Primera sala de La Celda (PR #11): la lámpara, el pizarrón, la puerta de salid
 
 ### Descárgalo en Google Play
 
-El juego está publicado como **beta abierta** en Google Play: cualquiera puede instalarlo desde el enlace y las actualizaciones llegan como versiones beta.
+El juego está publicado en **producción** en Google Play desde el 4 de diciembre de 2026, disponible en México. La versión de la tienda es la 0.1.0 e incluye La Celda, la primera zona; Las Raíces está en el código entregado (`f0b5de3`) y se juega compilando el proyecto.
 
-<a href="https://play.google.com/store/apps/details?id=com.themike54.elpasofinal"><img src="docs/img/03_google_play_beta.jpg" width="320" alt="Ficha de El Paso Final (Beta) en Google Play"></a>
+<a href="https://play.google.com/store/apps/details?id=com.themike54.elpasofinal"><img src="docs/img/03_google_play.jpg" width="640" alt="Ficha de El Paso Final en Google Play"></a>
 
 **[Instalar El Paso Final desde Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal)** (paquete `com.themike54.elpasofinal`, apto para mayores de 10 años).
 
@@ -58,7 +58,7 @@ setx GODOT_PATH "C:\ruta\a\Godot_v4.7.2-stable_win64_console.exe"   # abrir una 
 & $env:GODOT_PATH --path . --editor
 ```
 
-Para jugarlo sin compilar, instálalo desde [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal).
+Para jugar La Celda sin compilar, instala la versión de [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal).
 
 ### Qué hizo cada integrante
 
@@ -122,7 +122,7 @@ El código es MIT; el arte, la música y los textos son del equipo con todos los
 
 **El Paso Final** is an original 2D metroidvania for Android built by our team in Godot 4.7.2 (GDScript). An ESCOM student falls asleep rehearsing his thesis presentation and wakes up beneath the school; to graduate he must climb back to his classroom and beat three thesis-committee bosses.
 
-- **Play it:** open beta on [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal) — anyone can install it from the link.
+- **Play it:** in production on [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal) since December 4, 2026, available in Mexico. The store version (0.1.0) includes La Celda, the first zone; Las Raíces is in the submitted code and requires building the project.
 - **What is playable:** two zones (La Celda and the full Las Raíces zone with the Cockroach, Spitting Mushroom and Moth enemies, a bench, the Eterno NPC and the dash ability), katana combat, healing, wall jump, save slots, map, shop, fast travel, charms and tools, customizable touch controls and gamepad support.
 - **Source:** [TheMike54/el-paso-final](https://github.com/TheMike54/el-paso-final), `main` at [`f0b5de3`](https://github.com/TheMike54/el-paso-final/commit/f0b5de3). No game source is copied here.
 - **Run:** install Godot 4.7.2 stable, clone the repo, run the import, `verificar-entorno.ps1` and `validar.ps1` (commands above).
